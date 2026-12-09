@@ -463,7 +463,6 @@ A experiência estabeleceu uma base para o desenvolvimento de projetos futuros e
 Os materiais utilizados na apresentação final do projeto estão disponíveis nos seguintes links:
 
 - [Slides do pitch final — Google Slides](https://docs.google.com/presentation/d/1NZiPqIcN5J6yuZNcBz_I2ueNBswA4F1_/edit?usp=sharing)
-- [Apresentação em PowerPoint](../Gaucho_Grill_Figueiras_slide.pptx)
 
 ---
 
