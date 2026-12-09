@@ -85,8 +85,8 @@ O projeto contempla dez páginas interligadas.
 
 ### 5.1. Demonstração
 
-- [Acessar o site publicado](https://vitoria-camargo1109.github.io/projeto_GauchoChurrascaria/)
-- [Acessar o repositório](https://github.com/vitoria-camargo1109/projeto_GauchoChurrascaria)
+- [Acessar o site publicado](https://vitoria-camargo1109.github.io/gaucho-churrascaria/)
+- [Acessar o repositório](https://github.com/vitoria-camargo1109/gaucho-churrascaria)
 
 ---
 
@@ -405,7 +405,7 @@ Além disso, a geração automatizada de código poderia reduzir parte das oport
 
 O projeto foi publicado utilizando o GitHub Pages.
 
-[Acessar a demonstração acadêmica](https://vitoria-camargo1109.github.io/projeto_GauchoChurrascaria/)
+[Acessar a demonstração acadêmica](https://vitoria-camargo1109.github.io/gaucho-churrascaria/)
 
 ### 11.2. Domínio do estabelecimento
 
