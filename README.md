@@ -19,7 +19,7 @@ Redesign de um site institucional para uma churrascaria, com foco em identidade 
 ![Status](https://img.shields.io/badge/Status-Concluído-2E7D32?style=flat-square)
 ![Categoria](https://img.shields.io/badge/Categoria-Projeto_Acadêmico-261D1A?style=flat-square)
 
-**[Acessar o site](https://vitoria-camargo1109.github.io/projeto_GauchoChurrascaria/) · [Documentação acadêmica](./docs/relatorio-academico.md) · [Apresentação](https://docs.google.com/presentation/d/1NZiPqIcN5J6yuZNcBz_I2ueNBswA4F1_/edit?usp=sharing)**
+**[Acessar o site](https://vitoria-camargo1109.github.io/gaucho-churrascaria/) · [Documentação acadêmica](./docs/relatorio-academico.md) · [Apresentação](https://docs.google.com/presentation/d/1NZiPqIcN5J6yuZNcBz_I2ueNBswA4F1_/edit?usp=sharing)**
 
 </div>
 
@@ -50,7 +50,7 @@ O projeto foi publicado utilizando o GitHub Pages.
 
 <div align="center">
 
-<a href="https://vitoria-camargo1109.github.io/projeto_GauchoChurrascaria/">
+<a href="https://vitoria-camargo1109.github.io/gaucho-churrascaria/">
   <img src="https://img.shields.io/badge/ACESSAR_DEMONSTRAÇÃO-D90718?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar demonstração do site" />
 </a>
 
@@ -146,7 +146,7 @@ A identidade visual foi desenvolvida considerando as características da marca o
 ## 📂 Estrutura do projeto
 
 ```text
-projeto_GauchoChurrascaria/
+gaucho-churrascaria/
 │
 ├── assets/
 │
@@ -223,13 +223,13 @@ Essas práticas foram adotadas durante o desenvolvimento, sem representar uma ce
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/vitoria-camargo1109/projeto_GauchoChurrascaria.git
+git clone https://github.com/vitoria-camargo1109/gaucho-churrascaria.git
 ```
 
 ### 2. Acesse a pasta do projeto
 
 ```bash
-cd projeto_GauchoChurrascaria
+cd gaucho-churrascaria
 ```
 
 ### 3. Execute o projeto
@@ -288,7 +288,7 @@ A documentação acadêmica reúne informações detalhadas sobre o processo de 
 - [Relatório acadêmico completo](./docs/relatorio-academico.md)
 - [Slides da apresentação final](https://docs.google.com/presentation/d/1NZiPqIcN5J6yuZNcBz_I2ueNBswA4F1_/edit?usp=sharing)
 - [Apresentação em PowerPoint](./Gaucho_Grill_Figueiras_slide.pptx)
-- [Histórico de versões](https://github.com/vitoria-camargo1109/projeto_GauchoChurrascaria/releases)
+- [Histórico de versões](https://github.com/vitoria-camargo1109/gaucho-churrascaria/releases)
 
 ---
 
