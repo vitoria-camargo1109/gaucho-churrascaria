@@ -167,7 +167,6 @@ gaucho-churrascaria/
 │
 ├── paginas/
 │
-├── Gaucho_Grill_Figueiras_slide.pptx
 ├── index.html
 └── README.md
 ```
@@ -286,8 +285,6 @@ As sugestões foram avaliadas pela equipe, considerando os requisitos acadêmico
 A documentação acadêmica reúne informações detalhadas sobre o processo de desenvolvimento, decisões de design, validações, referências e reflexões da equipe.
 
 - [Relatório acadêmico completo](./docs/relatorio-academico.md)
-- [Slides da apresentação final](https://docs.google.com/presentation/d/1NZiPqIcN5J6yuZNcBz_I2ueNBswA4F1_/edit?usp=sharing)
-- [Apresentação em PowerPoint](./Gaucho_Grill_Figueiras_slide.pptx)
 - [Histórico de versões](https://github.com/vitoria-camargo1109/gaucho-churrascaria/releases)
 
 ---
